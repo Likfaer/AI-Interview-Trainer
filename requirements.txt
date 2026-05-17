@@ -1,0 +1,6 @@
+faster-whisper
+sounddevice
+soundfile
+requests
+pyttsx3
+# torch устанавливается отдельно через --index-url
